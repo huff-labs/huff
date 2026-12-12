@@ -11,7 +11,7 @@
 
 ---
 
-**Huff** is a family of lightweight, offline-first AI models built for everyday tasks on modest hardware. This repository contains the fine-tuning scripts, Ollama Modelfile templates, and local benchmarks used to build and evaluate them..
+**Huff** is a family of lightweight, offline-first AI models built for everyday tasks on modest hardware. This repository contains the fine-tuning scripts, Ollama Modelfile templates, and local benchmarks used to build and evaluate them.
 
 ## Repository Structure
 
